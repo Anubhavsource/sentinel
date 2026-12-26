@@ -2,6 +2,14 @@
 
 🎙️ Voice-secured demo payments using React, TypeScript, Node.js, Python, and DetectifAI. Faster Whisper transcribes audio locally; Eidos verifies speakers and Aletheia checks speech authenticity.
 
+## 💡 What makes Sentinel different?
+
+🎙️ Sentinel brings voice verification, synthetic speech detection, and payment-risk analysis into one demo.
+
+💸 Users review the amount and recipient before confirming a transfer.
+
+🛡️ Requests are blocked when voice checks are inconclusive.
+
 ## 🌍 Deploy a demo
 
 [Deploy to Render](https://render.com/deploy?repo=https://github.com/Nightingale676/sentinel)
